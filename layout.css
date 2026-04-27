@@ -1,0 +1,104 @@
+/* Mobile screen*/
+.container {
+    display: grid;
+    grid-template-areas:    "Header"
+                            "Navigasi"
+                            "Content"
+                            "ads"
+                            "Footer";
+    grid-template-rows: auto auto 1fr auto auto;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    min-height: 100vh;
+
+        .Header {
+        grid-area: Header;
+        background-color: antiquewhite;
+    }
+    .Navigasi {
+        grid-area: Navigasi;
+        background-color: lightgray;
+
+    }
+    .Content {
+        grid-area: Content;
+        background-color: white;
+    }
+    .ads {
+        grid-area: ads;
+        background-color: lightgray;
+    }
+    .Footer {
+        grid-area: Footer;
+        background-color: antiquewhite;
+    }
+}
+
+/* Tablet screen*/
+@media screen and (min-width: 768px) {
+    .container {
+        grid-template-areas:    "Header Header"
+                                "Navigasi Content"
+                                "ads ads"
+                                "Footer Footer";
+        grid-template-rows: auto 1fr auto auto;
+        grid-template-columns: 200px 1fr;
+    }
+
+    .Header {
+        grid-area: Header;
+        background-color: antiquewhite;
+    }
+    .Navigasi {
+        grid-area: Navigasi;
+        background-color: lightgray;
+
+    }
+    .Content {
+        grid-area: Content;
+        background-color: white;
+    }
+    .ads {
+        grid-area: ads;
+        background-color: lightgray;
+    }
+    .Footer {
+        grid-area: Footer;
+        background-color: antiquewhite;
+    }
+}
+
+/* Desktop screen*/
+@media screen and (min-width: 1024px) {
+    .container {
+        grid-template-areas:    "Header Header Header"
+                                "Navigasi Content ads"
+                                "Footer Footer Footer";
+        grid-template-rows: auto 1fr auto;
+        grid-template-columns: 200px 1fr 200px;
+    }
+
+        .Header {
+        grid-area: Header;
+        background-color: antiquewhite;
+    }
+    .Navigasi {
+        grid-area: Navigasi;
+        background-color: lightgray;
+
+    }
+    .Content {
+        grid-area: Content;
+        background-color: white;
+    }
+    .ads {
+        grid-area: ads;
+        background-color: lightgray;
+    }
+    .Footer {
+        grid-area: Footer;
+        background-color: antiquewhite;
+    }
+
+    
+}
